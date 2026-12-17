@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>kisinia restaurent</title>
+</head>
+<style>
+    body{
+        margin: 0;
+        background-color: rgb(252, 251, 250);
+    }
+    *{
+        margin: 0;
+    }
+
+    .nav{
+        display: flex;
+        justify-content: space-around;
+        background-color:rgb(5, 58, 19);
+        padding: 10px;
+    }
+    .nav a{
+        text-decoration: none;
+        font-size: 25px;
+        font-weight: bolder;
+         color: white;
+    }
+    .nav a:hover{
+        border: 1px solid white;
+        padding: 2px;
+        background-color: white;
+        border-radius: 10px;
+        color: black;
+    }
+
+
+
+
+
+
+
+    .button button{
+        color: white;
+        background-color:rgb(5, 58, 19);
+        height: 30px;
+        border-radius: 10px;
+        margin-top: 10px;
+        margin-bottom: 10px;
+        margin-left: 10px;  
+    }
+
+        .bookingpart{
+        display: flex;
+        justify-content: center;
+        gap: 30px;
+    }
+    .booking{
+        
+    }
+
+.booking img{
+    border: 1px solid black;
+    width: 500px;
+    height: 300px;
+    border-radius: 10px;
+    margin-left: 10px;
+    
+}
+.booking p{
+    margin-top: 10px;
+    margin-bottom: 20px;
+    font-size: 20px;
+    font-weight: bolder;
+}
+.booking h3{
+    margin-bottom: 10px;
+    font-weight: lighter;
+    font-size: 20px;
+}
+
+.malipo{
+    justify-content: center;
+    border: 1px solid white;
+    padding: 10px;
+    border-radius: 10px;
+    width: 400px;
+    height: 280px;
+    box-shadow: 0 5px 10px;
+}
+.malipo h3{
+    border: 2px solid blue;
+    padding: 10px;
+    width: 250px;
+    margin-bottom: 10px;
+    margin-top: 10px;
+    border-radius: 10px;
+    font-size: 17px;
+}
+
+.malipo h3 img{
+    width: 40px;
+}
+.malipo h4{
+    border: 2px solid tomato;
+    padding: 10px;
+    width: 250px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    font-size: 17px;
+}
+.malipo h4 img{
+    width: 40px;
+    border-radius: 10px;
+}
+.malipo h2{
+    border: 2px solid red;
+    padding: 10px;
+    width: 250px;
+    border-radius: 10px;
+    font-size: 17px;
+}
+
+.malipo h2 img{
+    width: 30px;
+    border-radius: 10px;
+}
+
+
+
+
+.trackingall{
+    display: flex;
+    justify-content: center;
+}
+.map{
+    border: 1px solid black;
+    width: 900px;
+    height: 300px;
+    background-color: green;
+    margin-top: 10px;
+    border-radius: 10px;
+}
+
+
+
+
+
+
+
+/* KIBOX CHA MALIPO KINAANZA HAPA */
+
+
+</style>
+<body>
+    
+<section class="navbarall">
+    <div class="navpart">
+
+        <div class="nav">
+            <a href="index.html" class="active" id="us">Home</a>
+            <a href="table.html" class="active">Table</a>
+            <a href="profile.html" class="active">Profile</a>
+        </div>
+
+    </div>
+</section>
+
+
+<div class="button">
+<button>← Back to menu</button>
+</div>
+
+<section class="bookall">
+    <div class="bookingpart">
+
+        <div class="booking">
+            <img src="picha/title image.jpg" alt="image">
+            <p>Pilau kuku</p>
+            <h3>Bei 20000 pamoja na delivery</h3>
+        </div>
+
+        <div class="malipo">
+            <p>Fanya malipo kwa    Jina ZAN RESTAURENT </p>
+            <h3 id="yas"><span>  <img src="picha/yas.png">  </span>Mixx Bay Yas</h3>
+            <h4><span id="halo">  <img src="picha/halotel.jpg"></span>Halotel</h4>
+            <h2><span id="air">  <img src="picha/airtel.png"></span>Airtel</h2>    
+        </div>
+    </div>
+</section>
+
+
+
+<div class="paymentall" id="pay">
+<div class="payment">
+    <h2>Fanya Malaipo</h2>
+
+    <p id="sim">ingiza namaba ya sim</p>
+    <input type="text" placeholder="namab ya simu">
+    <p id="password">Ingiza password</p>
+    <input type="password" placeholder="password">
+
+
+    <button id ="thibitisha">Thibitisha</button>
+    <button id="ghairi">Ghairi </button>
+
+ 
+</div>
+</div>
+
+
+<style>
+    .paymentall{
+        position: fixed;
+        display: none;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        justify-content: center;
+        background-color: rgb(0, 0, 0, 0.6);
+
+    }
+    .paymentall.wazi{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+    }
+    .payment{
+        background-color: white;
+        border: 1px solid black;
+        width: 300px;
+        height: fit-content;
+        border-radius: 10px;
+        padding: 20px;
+    }
+    .payment{
+        display: flex;
+        flex-direction: column;
+    }
+    .payment h2{
+        position: relative;
+        bottom: 10px;
+    }
+    .payment input{
+        border: 1px solid black;
+        width: 230px;
+        height: 30px;
+        border-radius: 6px;
+    }
+    .payment p{
+        margin-top: 10px;
+        margin-bottom: 5px;
+    }
+    #thibitisha{
+        border: 1px solid white;
+        margin-top: 10px;
+        background-color: rgb(108, 114, 108);
+        border-radius: 12px;
+        height: 35px;
+
+        color: white;
+    }
+    #ghairi{
+        width: 50px;
+        margin-top: 10px;
+        background-color: rgb(98, 94, 88);
+        border: 1px solid blue;
+        border-radius: 5px;
+        margin-left: 250px;
+        position: relative;
+        top: 10px;
+        color: white;
+    }
+    
+</style>
+
+
+
+
+<section class="tracking">
+    <div class="trackingall">
+    <div class="map">
+
+    </div>
+    </div>
+</section>
+
+<script>
+    const pay = document.getElementById("pay");
+    const ghairi = document.getElementById("ghairi");
+    const masanduku = document.querySelectorAll(".malipo h3, .malipo h4, .malipo h2");
+
+    masanduku.forEach(function(sanduku){
+        sanduku.onclick = function(){
+            pay.classList.add("wazi");
+        };
+    });
+
+    ghairi.onclick = function(){
+        pay.classList.remove("wazi");
+    };
+</script>
